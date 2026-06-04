@@ -1,5 +1,14 @@
 # Percona Agent Skills
 
+> [!IMPORTANT]
+> **This repo has moved.** These skills have been merged into the consolidated, org-maintained pack at **[Percona-Lab/skills](https://github.com/Percona-Lab/skills)** — one authoritative home for Percona agent skills, covering the MySQL ecosystem here plus MongoDB, PostgreSQL, the Kubernetes Operators, and the `percona-dk` MCP. Please install, file issues, and send PRs there from now on:
+>
+> ```
+> npx skills add Percona-Lab/skills
+> ```
+>
+> The author of this repo co-maintains the imported MySQL skills there. This repo is kept for history and will not receive further updates.
+
 Short **SKILL.md** briefings for AI coding agents — so they get right what they often get wrong about **Percona Server for MySQL** and the wider Percona ecosystem (XtraBackup, Toolkit, XtraDB Cluster, PMM, and the Kubernetes Operators). Skills install on the **AI agent**, not on your database server.
 
 ## What is a skill?
